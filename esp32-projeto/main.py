@@ -21,8 +21,8 @@ SENHA = ""
 
 MQTT_TOPIC = "projeto-unip/estacao-meteorologica/temperatura"
 
-WIFI_SSID = "Marcio_2.4G"
-WIFI_SENHA = "@@58974314@@"
+WIFI_SSID = ""
+WIFI_SENHA = ""
 
 
 # ==================================================
